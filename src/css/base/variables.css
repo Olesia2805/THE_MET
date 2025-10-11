@@ -1,2 +1,5 @@
 :root {
+  --accent-main: rgb(209, 45, 53);
+  --main-dark: rgb(22, 22, 22);
+  --font-family: 'Cinzel', sans-serif;
 }

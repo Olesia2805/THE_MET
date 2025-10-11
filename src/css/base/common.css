@@ -1,8 +1,4 @@
-/* body {
-  font-family: ;
-  color: ;
-} */
-
-.wrapper {
-  min-height: 100%;
+body {
+  font-family: var(--font-family);
+  color: var(--main-dark);
 }
