@@ -1,10 +1,10 @@
 @import url(base/reset.css);
 @import url(base/variables.css);
-@import url(base/common.css);
-@import url(base/container.css);
 @import url(layout/header.css);
 @import url(layout/home.css);
-@import url(layout/about_us.css);
+@import url(layout/about-us.css);
 @import url(layout/gallery.css);
-@import url(layout/explore_online.css);
+@import url(layout/explore-online.css);
 @import url(layout/contacts.css);
+@import url(layout/menu.css);
+@import url(layout/footer.css);
